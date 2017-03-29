@@ -1,5 +1,3 @@
-# TCC Research wiki!
-
 As principais perguntas que precisaremos pensar nesta pesquisa de mercado, para entender melhor o que as pessoas pensam sobre nossa ideia, se tem algo à acrescentar, e qual sua opinião perante nosso "principal concorrente" _(Tinder)_
 
 Form para levantamento de mercado, seguindo o exemplo abaixo:
